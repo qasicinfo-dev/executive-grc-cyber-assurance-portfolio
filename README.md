@@ -5,7 +5,11 @@
 
 Explore my [visual learning collection](visual-learning/), where cybersecurity study illustrations are paired with explanations of the purpose, steps and limitations of each workflow. The initial examples cover Nmap and vulnerability management and connect to my Project 3 case study. The visuals are learning aids, not evidence that every depicted action was completed.
 
-[About me](#professional-statement) | [My cybersecurity training](#cybersecurity-training) | [Skills and knowledge](#skills-and-knowledge) | [Tools explored](#tools-and-technologies-explored) | [My projects](#portfolio-projects) | [Evidence and responsible use](#evidence-and-responsible-use)
+### Completed TryHackMe labs and technical assurance learning
+
+Explore my [TryHackMe lab index](tryhackme-labs/), a recruiter-friendly record of completed learning rooms across security operations, incident response, forensics, networking, vulnerability management, application security and cloud security. It links to completed rooms and maps the learning to governance and assurance.
+
+[About me](#professional-statement) | [My cybersecurity training](#cybersecurity-training) | [TryHackMe labs](tryhackme-labs/) | [Skills and knowledge](#skills-and-knowledge) | [Tools explored](#tools-and-technologies-explored) | [My projects](#portfolio-projects) | [Evidence and responsible use](#evidence-and-responsible-use)
 
 
 **Cyber Risk • Governance and Assurance • Security Operations • Digital Resilience**
